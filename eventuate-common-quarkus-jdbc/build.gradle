@@ -7,7 +7,7 @@ plugins {
 
 
 dependencies {
-    api "io.eventuate.common:eventuate-common-jdbc:$eventuateCommonDatabaseVersion"
+    api "io.eventuate.common.database:eventuate-common-jdbc:$eventuateCommonDatabaseVersion"
 
     api 'io.quarkus:quarkus-core'
     api 'io.quarkus.arc:arc'
@@ -17,7 +17,7 @@ dependencies {
     testImplementation project (":eventuate-common-quarkus-id")
     testImplementation project (":eventuate-common-quarkus-jdbc-test-configuration")
 
-    testImplementation "io.eventuate.common:eventuate-common-jdbc-tests:$eventuateCommonDatabaseVersion"
+    testImplementation "io.eventuate.common.database:eventuate-common-jdbc-tests:$eventuateCommonDatabaseVersion"
     testImplementation 'io.quarkus:quarkus-junit5'
     testRuntimeOnly "org.junit.platform:junit-platform-launcher:1.14.0"
 

@@ -5,7 +5,7 @@ plugins {
 
 
 dependencies {
-    api "io.eventuate.common:eventuate-common-id:$eventuateCommonIdVersion"
+    api "io.eventuate.common.id:eventuate-common-id:$eventuateCommonIdVersion"
 
     api 'io.quarkus:quarkus-core'
     api 'io.quarkus.arc:arc'

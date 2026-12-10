@@ -1,8 +1,8 @@
 package io.eventuate.common.quarkus.inmemorydatabase;
 
-import io.eventuate.common.inmemorydatabase.EventuateDatabaseScriptSupplier;
-import io.eventuate.common.jdbc.EventuateJdbcStatementExecutor;
-import io.eventuate.common.jdbc.EventuateTransactionTemplate;
+import io.eventuate.common.database.inmemorydatabase.EventuateDatabaseScriptSupplier;
+import io.eventuate.common.database.jdbc.EventuateJdbcStatementExecutor;
+import io.eventuate.common.database.jdbc.EventuateTransactionTemplate;
 import io.quarkus.runtime.Startup;
 
 import jakarta.annotation.PostConstruct;

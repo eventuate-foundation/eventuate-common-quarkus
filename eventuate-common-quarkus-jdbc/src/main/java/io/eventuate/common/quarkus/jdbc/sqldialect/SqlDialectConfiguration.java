@@ -1,11 +1,11 @@
 package io.eventuate.common.quarkus.jdbc.sqldialect;
 
-import io.eventuate.common.jdbc.sqldialect.DefaultEventuateSqlDialect;
-import io.eventuate.common.jdbc.sqldialect.EventuateSqlDialect;
-import io.eventuate.common.jdbc.sqldialect.MsSqlDialect;
-import io.eventuate.common.jdbc.sqldialect.MySqlDialect;
-import io.eventuate.common.jdbc.sqldialect.PostgresDialect;
-import io.eventuate.common.jdbc.sqldialect.SqlDialectSelector;
+import io.eventuate.common.database.jdbc.sqldialect.DefaultEventuateSqlDialect;
+import io.eventuate.common.database.jdbc.sqldialect.EventuateSqlDialect;
+import io.eventuate.common.database.jdbc.sqldialect.MsSqlDialect;
+import io.eventuate.common.database.jdbc.sqldialect.MySqlDialect;
+import io.eventuate.common.database.jdbc.sqldialect.PostgresDialect;
+import io.eventuate.common.database.jdbc.sqldialect.SqlDialectSelector;
 import org.eclipse.microprofile.config.inject.ConfigProperty;
 
 import jakarta.enterprise.inject.Instance;

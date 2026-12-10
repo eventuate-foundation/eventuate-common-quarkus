@@ -1,8 +1,8 @@
 package io.eventuate.common.quarkus.jdbc;
 
-import io.eventuate.common.jdbc.*;
-import io.eventuate.common.jdbc.sqldialect.EventuateSqlDialect;
-import io.eventuate.common.jdbc.sqldialect.SqlDialectSelector;
+import io.eventuate.common.database.jdbc.*;
+import io.eventuate.common.database.jdbc.sqldialect.EventuateSqlDialect;
+import io.eventuate.common.database.jdbc.sqldialect.SqlDialectSelector;
 import io.quarkus.arc.DefaultBean;
 import org.eclipse.microprofile.config.inject.ConfigProperty;
 

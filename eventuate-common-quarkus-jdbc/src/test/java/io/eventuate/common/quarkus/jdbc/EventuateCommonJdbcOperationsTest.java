@@ -1,14 +1,14 @@
 package io.eventuate.common.quarkus.jdbc;
 
 import io.eventuate.common.id.IdGenerator;
-import io.eventuate.common.jdbc.EventuateCommonJdbcOperations;
-import io.eventuate.common.jdbc.EventuateDuplicateKeyException;
-import io.eventuate.common.jdbc.EventuateJdbcStatementExecutor;
-import io.eventuate.common.jdbc.EventuateSchema;
-import io.eventuate.common.jdbc.EventuateTransactionTemplate;
-import io.eventuate.common.jdbc.sqldialect.EventuateSqlDialect;
-import io.eventuate.common.jdbc.sqldialect.SqlDialectSelector;
-import io.eventuate.common.jdbc.tests.AbstractEventuateCommonJdbcOperationsTest;
+import io.eventuate.common.database.jdbc.EventuateCommonJdbcOperations;
+import io.eventuate.common.database.jdbc.EventuateDuplicateKeyException;
+import io.eventuate.common.database.jdbc.EventuateJdbcStatementExecutor;
+import io.eventuate.common.database.jdbc.EventuateSchema;
+import io.eventuate.common.database.jdbc.EventuateTransactionTemplate;
+import io.eventuate.common.database.jdbc.sqldialect.EventuateSqlDialect;
+import io.eventuate.common.database.jdbc.sqldialect.SqlDialectSelector;
+import io.eventuate.common.database.jdbc.tests.AbstractEventuateCommonJdbcOperationsTest;
 import io.eventuate.common.quarkus.jdbc.test.configuration.TestProfileResolver;
 import io.quarkus.test.junit.QuarkusTest;
 import io.quarkus.test.junit.TestProfile;

@@ -5,7 +5,7 @@ plugins {
 
 
 dependencies {
-    api "io.eventuate.common:eventuate-common-in-memory-database:$eventuateCommonDatabaseVersion"
+    api "io.eventuate.common.database:eventuate-common-in-memory-database:$eventuateCommonDatabaseVersion"
 
     api project (":eventuate-common-quarkus-jdbc")
 
