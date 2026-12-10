@@ -5,15 +5,19 @@ workflows:
   build-test-and-deploy:
     jobs:
       - eventuate-gradle-build-and-test/build-and-test:
+          java_version_to_install: "17"
           name: build-and-test-mysql8
           script: ./build-and-test-all-mysql8.sh
       - eventuate-gradle-build-and-test/build-and-test:
+          java_version_to_install: "17"
           name: build-and-test-mssql
           script: ./build-and-test-all-mssql.sh
       - eventuate-gradle-build-and-test/build-and-test:
+          java_version_to_install: "17"
           name: build-and-test-postgres
           script: ./build-and-test-all-postgres.sh
       - eventuate-gradle-build-and-test/build-and-test:
+          java_version_to_install: "17"
           name: deploy-artifacts
           context:
             - publish
