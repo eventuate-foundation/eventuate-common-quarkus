@@ -35,7 +35,6 @@ subprojects {
 
     repositories {
         mavenCentral()
-        jcenter()
         eventuateMavenRepoUrl.split(',').each { repoUrl -> maven { url repoUrl } }
     }
 
@@ -62,7 +61,8 @@ gradle.projectsEvaluated {
 dockerCompose {
     removeOrphans = true
 
-    environment.put "EVENTUATE_COMMON_VERSION", eventuateCommonImageVersion
+    environment.put "EVENTUATE_COMMON_DATABASE_VERSION", eventuateCommonDatabaseImageVersion
+    environment.put "EVENTUATE_COMMON_ZOOKEEPER_VERSION", eventuateCommonZookeeperImageVersion
 
     mysql8 {
         projectName = null
@@ -80,5 +80,11 @@ dockerCompose {
         projectName = null
         useComposeFiles = ["docker-compose-mssql.yml", "docker-compose-zookeeper.yml"]
         removeContainers = Boolean.valueOf(project.ext.removeContainers)
+    }
+}
+
+subprojects {
+    tasks.withType(Javadoc).configureEach {
+        dependsOn tasks.matching { it.name == 'jandex' }
     }
 }

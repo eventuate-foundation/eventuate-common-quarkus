@@ -1,7 +1,7 @@
 package io.eventuate.common.quarkus.jdbc;
 
-import javax.inject.Singleton;
-import javax.transaction.Transactional;
+import jakarta.inject.Singleton;
+import jakarta.transaction.Transactional;
 import java.util.function.Supplier;
 
 @Singleton

@@ -2,12 +2,12 @@ import org.apache.tools.ant.filters.ReplaceTokens
 
 plugins {
     id "io.quarkus" version "${quarkusVersion}"
-    id 'org.kordamp.gradle.jandex' version '0.6.0'
+    id 'org.kordamp.gradle.jandex' version '2.3.0'
 }
 
 
 dependencies {
-    api "io.eventuate.common:eventuate-common-jdbc:$eventuateCommonVersion"
+    api "io.eventuate.common:eventuate-common-jdbc:$eventuateCommonDatabaseVersion"
 
     api 'io.quarkus:quarkus-core'
     api 'io.quarkus.arc:arc'
@@ -17,7 +17,7 @@ dependencies {
     testImplementation project (":eventuate-common-quarkus-id")
     testImplementation project (":eventuate-common-quarkus-jdbc-test-configuration")
 
-    testImplementation "io.eventuate.common:eventuate-common-jdbc-tests:$eventuateCommonVersion"
+    testImplementation "io.eventuate.common:eventuate-common-jdbc-tests:$eventuateCommonDatabaseVersion"
     testImplementation 'io.quarkus:quarkus-junit5'
     testRuntimeOnly "org.junit.platform:junit-platform-launcher:1.14.0"
 

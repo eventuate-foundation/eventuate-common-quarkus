@@ -1,11 +1,11 @@
 plugins {
     id "io.quarkus" version "${quarkusVersion}"
-    id 'org.kordamp.gradle.jandex' version '0.6.0'
+    id 'org.kordamp.gradle.jandex' version '2.3.0'
 }
 
 
 dependencies {
-    api "io.eventuate.common:eventuate-common-id:$eventuateCommonVersion"
+    api "io.eventuate.common:eventuate-common-id:$eventuateCommonIdVersion"
 
     api 'io.quarkus:quarkus-core'
     api 'io.quarkus.arc:arc'

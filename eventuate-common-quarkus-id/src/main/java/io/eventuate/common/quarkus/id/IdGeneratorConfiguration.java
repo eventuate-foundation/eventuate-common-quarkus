@@ -5,7 +5,7 @@ import io.eventuate.common.id.DatabaseIdGenerator;
 import io.eventuate.common.id.IdGenerator;
 import org.eclipse.microprofile.config.inject.ConfigProperty;
 
-import javax.inject.Singleton;
+import jakarta.inject.Singleton;
 import java.util.Optional;
 
 @Singleton

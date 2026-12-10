@@ -6,8 +6,8 @@ import io.eventuate.common.jdbc.sqldialect.SqlDialectSelector;
 import io.quarkus.arc.DefaultBean;
 import org.eclipse.microprofile.config.inject.ConfigProperty;
 
-import javax.enterprise.inject.Instance;
-import javax.inject.Singleton;
+import jakarta.enterprise.inject.Instance;
+import jakarta.inject.Singleton;
 import javax.sql.DataSource;
 import java.sql.SQLException;
 import java.util.Optional;
