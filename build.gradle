@@ -9,6 +9,7 @@ buildscript {
     dependencies {
         classpath "com.avast.gradle:gradle-docker-compose-plugin:$dockerComposePluginVersion"
         classpath "io.eventuate.plugins.gradle:eventuate-plugins-gradle-publish:$eventuatePluginsGradleVersion"
+        classpath "io.eventuate.plugins.gradle:eventuate-plugins-gradle-test-variants:$eventuatePluginsGradleVersion"
     }
 }
 
@@ -55,6 +56,30 @@ gradle.projectsEvaluated {
         group = JavaBasePlugin.DOCUMENTATION_GROUP
 
         destinationDir file("$buildDir/docs/javadoc")
+    }
+}
+
+apply plugin: "io.eventuate.plugins.gradle.testvariants.TestVariants"
+
+// Each database's DbId, DbIdDatabaseId and Json variants run only eventuate-common-quarkus-jdbc's tests, in the database's job
+testVariants {
+    variant('mysql8') {
+        database 'mysql'; environment EVENTUATEDATABASE: 'mysql'
+        variant('DbId')           { optIn true; environment USE_DB_ID: 'true' }
+        variant('DbIdDatabaseId') { optIn true; environment USE_DB_ID: 'true', EVENTUATE_OUTBOX_ID: '1' }
+        variant('Json')           { optIn true; environment USE_JSON_PAYLOAD_AND_HEADERS: 'true' }
+    }
+    variant('postgres') {
+        database 'postgres'; environment EVENTUATEDATABASE: 'postgresql'
+        variant('DbId')           { optIn true; environment USE_DB_ID: 'true' }
+        variant('DbIdDatabaseId') { optIn true; environment USE_DB_ID: 'true', EVENTUATE_OUTBOX_ID: '1' }
+        variant('Json')           { optIn true; environment USE_JSON_PAYLOAD_AND_HEADERS: 'true' }
+    }
+    variant('mssql') {
+        database 'mssql'; environment EVENTUATEDATABASE: 'mssql'
+        variant('DbId')           { optIn true; environment USE_DB_ID: 'true' }
+        variant('DbIdDatabaseId') { optIn true; environment USE_DB_ID: 'true', EVENTUATE_OUTBOX_ID: '1' }
+        variant('Json')           { optIn true; environment USE_JSON_PAYLOAD_AND_HEADERS: 'true' }
     }
 }
 

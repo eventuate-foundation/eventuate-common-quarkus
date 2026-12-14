@@ -3,4 +3,4 @@
 export DATABASE=mysql8
 export EVENTUATEDATABASE=mysql
 
-./_build-and-test-all.sh
+./_build-and-test-all.sh mysql8 "$@"
